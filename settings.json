@@ -1,0 +1,63 @@
+{
+  "sequence": {
+    "name": "Threads_Timeline",
+    "width": 1080,
+    "height": 1920,
+    "fps_numerator": 30,
+    "fps_denominator": 1,
+    "drop_frame": false,
+    "audio_sample_rate": 48000,
+    "audio_depth": 16,
+    "audio_channels": 2,
+    "pixel_aspect_ratio": "square",
+    "anamorphic": false,
+    "field_dominance": "none",
+    "color_depth": 24,
+    "start_timecode": "00:00:00:00",
+    "start_frame": 0
+  },
+  "timeline": {
+    "default_gap_seconds": 0.5,
+    "default_still_duration_frames": 3600,
+    "default_pop_audio": "public/assets/aistudio/Hollow_Pop_01_50ce5666.wav",
+    "threads_image_scale_percent": 120,
+    "keep_empty_tracks": true
+  },
+  "background": {
+    "enabled": false,
+    "folder": "background_gameplay",
+    "handle_seconds": 10.0,
+    "seed": null,
+    "supported_extensions": [".mp4", ".mov", ".m4v", ".mkv", ".avi", ".webm"]
+  },
+  "music": {
+    "enabled": false,
+    "library_folder": "Music_Library",
+    "category": null,
+    "song": null,
+    "selection_mode": "manual",
+    "seed": null,
+    "gain_db": 0.0
+  },
+  "track_layout": {
+    "video_track_count": 7,
+    "audio_track_count": 6,
+    "video_tracks": {
+      "1": "background",
+      "2": "threads_images",
+      "3": "memes",
+      "4": "empty",
+      "5": "empty",
+      "6": "empty",
+      "7": "empty"
+    },
+    "audio_tracks": {
+      "1": "voiceover",
+      "2": "pop",
+      "3": "meme_audio",
+      "4": "empty",
+      "5": "empty",
+      "6": "music"
+    }
+  }
+}

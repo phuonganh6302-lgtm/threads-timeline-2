@@ -1,0 +1,724 @@
+[
+  {
+    "file": "00_original_generated.xml",
+    "xmeml_version": "5",
+    "well_formed": true,
+    "dtd_v4": "NOT_RUN (no official xmeml_v4.dtd; 0 v5-only elements used)",
+    "dtd_v4_error_count": null,
+    "dtd_v5_error_count": 0,
+    "dtd_v5_sample_errors": [],
+    "v5_only_elements_used": [],
+    "structural_error_count": 0,
+    "structural_errors": [],
+    "integrity": {
+      "video_tracks": 7,
+      "audio_tracks": 6,
+      "sequence_duration": 743,
+      "max_clip_end": 743,
+      "total_clipitems": 26,
+      "unique_file_defs": 19,
+      "duplicate_clipitem_ids": [],
+      "file_id_errors": [],
+      "duplicate_url_different_file_ids": {},
+      "reused_file_refs": {
+        "file-1": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/meme_01_long_with_audio.mp4"
+        },
+        "file-12": {
+          "total_clipitem_uses": 6,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/pop_sfx.wav"
+        },
+        "file-3": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/meme_02_short_with_audio.mp4"
+        }
+      },
+      "link_consistency_errors": [],
+      "timing_errors": []
+    },
+    "bytes": 36043
+  },
+  {
+    "file": "01_generated_v4.xml",
+    "xmeml_version": "4",
+    "well_formed": true,
+    "dtd_v4": "NOT_RUN (no official xmeml_v4.dtd; 0 v5-only elements used)",
+    "dtd_v4_error_count": null,
+    "dtd_v5_error_count": 0,
+    "dtd_v5_sample_errors": [],
+    "v5_only_elements_used": [],
+    "structural_error_count": 1,
+    "structural_errors": [
+      "<xmeml> version must be '5', got '4'."
+    ],
+    "integrity": {
+      "video_tracks": 7,
+      "audio_tracks": 6,
+      "sequence_duration": 743,
+      "max_clip_end": 743,
+      "total_clipitems": 26,
+      "unique_file_defs": 19,
+      "duplicate_clipitem_ids": [],
+      "file_id_errors": [],
+      "duplicate_url_different_file_ids": {},
+      "reused_file_refs": {
+        "file-1": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/meme_01_long_with_audio.mp4"
+        },
+        "file-12": {
+          "total_clipitem_uses": 6,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/pop_sfx.wav"
+        },
+        "file-3": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/meme_02_short_with_audio.mp4"
+        }
+      },
+      "link_consistency_errors": [],
+      "timing_errors": []
+    },
+    "bytes": 36043
+  },
+  {
+    "file": "02_premiere_reference_control.xml",
+    "xmeml_version": "4",
+    "well_formed": true,
+    "dtd_v4": "NOT_RUN (no official xmeml_v4.dtd; 0 v5-only elements used)",
+    "dtd_v4_error_count": null,
+    "dtd_v5_error_count": 87,
+    "dtd_v5_sample_errors": [
+      "Undeclared DTD attribute 'TL.SQAudioVisibleBase' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQVideoVisibleBase' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQVisibleBaseTime' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQAVDividerPosition' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQHideShyTracks' on <sequence> at /xmeml/sequence[1]."
+    ],
+    "v5_only_elements_used": [],
+    "structural_error_count": 2,
+    "structural_errors": [
+      "<xmeml> version must be '5', got '4'.",
+      "Clipitem clipitem-1 <duration>=1294705 != end-start=149."
+    ],
+    "integrity": {
+      "video_tracks": 3,
+      "audio_tracks": 3,
+      "sequence_duration": 149,
+      "max_clip_end": 149,
+      "total_clipitems": 1,
+      "unique_file_defs": 1,
+      "duplicate_clipitem_ids": [],
+      "file_id_errors": [],
+      "duplicate_url_different_file_ids": {},
+      "reused_file_refs": {},
+      "link_consistency_errors": [],
+      "timing_errors": []
+    },
+    "bytes": 7333
+  },
+  {
+    "file": "03_reference_single_png.xml",
+    "xmeml_version": "4",
+    "well_formed": true,
+    "dtd_v4": "NOT_RUN (no official xmeml_v4.dtd; 0 v5-only elements used)",
+    "dtd_v4_error_count": null,
+    "dtd_v5_error_count": 87,
+    "dtd_v5_sample_errors": [
+      "Undeclared DTD attribute 'TL.SQAudioVisibleBase' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQVideoVisibleBase' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQVisibleBaseTime' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQAVDividerPosition' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQHideShyTracks' on <sequence> at /xmeml/sequence[1]."
+    ],
+    "v5_only_elements_used": [],
+    "structural_error_count": 2,
+    "structural_errors": [
+      "<xmeml> version must be '5', got '4'.",
+      "Clipitem clipitem-1 <duration>=1294705 != end-start=149."
+    ],
+    "integrity": {
+      "video_tracks": 3,
+      "audio_tracks": 3,
+      "sequence_duration": 149,
+      "max_clip_end": 149,
+      "total_clipitems": 1,
+      "unique_file_defs": 1,
+      "duplicate_clipitem_ids": [],
+      "file_id_errors": [],
+      "duplicate_url_different_file_ids": {},
+      "reused_file_refs": {},
+      "link_consistency_errors": [],
+      "timing_errors": []
+    },
+    "bytes": 7338
+  },
+  {
+    "file": "04_generated_single_png.xml",
+    "xmeml_version": "4",
+    "well_formed": true,
+    "dtd_v4": "NOT_RUN (no official xmeml_v4.dtd; 0 v5-only elements used)",
+    "dtd_v4_error_count": null,
+    "dtd_v5_error_count": 87,
+    "dtd_v5_sample_errors": [
+      "Undeclared DTD attribute 'TL.SQAudioVisibleBase' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQVideoVisibleBase' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQVisibleBaseTime' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQAVDividerPosition' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQHideShyTracks' on <sequence> at /xmeml/sequence[1]."
+    ],
+    "v5_only_elements_used": [],
+    "structural_error_count": 2,
+    "structural_errors": [
+      "<xmeml> version must be '5', got '4'.",
+      "Clipitem clipitem-v2-1 <duration>=1294705 != end-start=145."
+    ],
+    "integrity": {
+      "video_tracks": 3,
+      "audio_tracks": 3,
+      "sequence_duration": 145,
+      "max_clip_end": 145,
+      "total_clipitems": 1,
+      "unique_file_defs": 1,
+      "duplicate_clipitem_ids": [],
+      "file_id_errors": [],
+      "duplicate_url_different_file_ids": {},
+      "reused_file_refs": {},
+      "link_consistency_errors": [],
+      "timing_errors": []
+    },
+    "bytes": 8256
+  },
+  {
+    "file": "05_generated_png_plus_mp3.xml",
+    "xmeml_version": "4",
+    "well_formed": true,
+    "dtd_v4": "NOT_RUN (no official xmeml_v4.dtd; 0 v5-only elements used)",
+    "dtd_v4_error_count": null,
+    "dtd_v5_error_count": 87,
+    "dtd_v5_sample_errors": [
+      "Undeclared DTD attribute 'TL.SQAudioVisibleBase' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQVideoVisibleBase' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQVisibleBaseTime' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQAVDividerPosition' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQHideShyTracks' on <sequence> at /xmeml/sequence[1]."
+    ],
+    "v5_only_elements_used": [],
+    "structural_error_count": 2,
+    "structural_errors": [
+      "<xmeml> version must be '5', got '4'.",
+      "Clipitem clipitem-v2-1 <duration>=1294705 != end-start=145."
+    ],
+    "integrity": {
+      "video_tracks": 3,
+      "audio_tracks": 3,
+      "sequence_duration": 145,
+      "max_clip_end": 145,
+      "total_clipitems": 2,
+      "unique_file_defs": 2,
+      "duplicate_clipitem_ids": [],
+      "file_id_errors": [],
+      "duplicate_url_different_file_ids": {},
+      "reused_file_refs": {},
+      "link_consistency_errors": [],
+      "timing_errors": []
+    },
+    "bytes": 9439
+  },
+  {
+    "file": "06_generated_png_plus_meme.xml",
+    "xmeml_version": "4",
+    "well_formed": true,
+    "dtd_v4": "NOT_RUN (no official xmeml_v4.dtd; 0 v5-only elements used)",
+    "dtd_v4_error_count": null,
+    "dtd_v5_error_count": 87,
+    "dtd_v5_sample_errors": [
+      "Undeclared DTD attribute 'TL.SQAudioVisibleBase' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQVideoVisibleBase' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQVisibleBaseTime' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQAVDividerPosition' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQHideShyTracks' on <sequence> at /xmeml/sequence[1]."
+    ],
+    "v5_only_elements_used": [],
+    "structural_error_count": 2,
+    "structural_errors": [
+      "<xmeml> version must be '5', got '4'.",
+      "Clipitem clipitem-v2-1 <duration>=1294705 != end-start=145."
+    ],
+    "integrity": {
+      "video_tracks": 3,
+      "audio_tracks": 3,
+      "sequence_duration": 145,
+      "max_clip_end": 145,
+      "total_clipitems": 3,
+      "unique_file_defs": 3,
+      "duplicate_clipitem_ids": [],
+      "file_id_errors": [],
+      "duplicate_url_different_file_ids": {},
+      "reused_file_refs": {},
+      "link_consistency_errors": [],
+      "timing_errors": []
+    },
+    "bytes": 10936
+  },
+  {
+    "file": "07_generated_png_plus_audio_unlinked.xml",
+    "xmeml_version": "4",
+    "well_formed": true,
+    "dtd_v4": "NOT_RUN (no official xmeml_v4.dtd; 0 v5-only elements used)",
+    "dtd_v4_error_count": null,
+    "dtd_v5_error_count": 87,
+    "dtd_v5_sample_errors": [
+      "Undeclared DTD attribute 'TL.SQAudioVisibleBase' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQVideoVisibleBase' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQVisibleBaseTime' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQAVDividerPosition' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQHideShyTracks' on <sequence> at /xmeml/sequence[1]."
+    ],
+    "v5_only_elements_used": [],
+    "structural_error_count": 2,
+    "structural_errors": [
+      "<xmeml> version must be '5', got '4'.",
+      "Clipitem clipitem-v2-1 <duration>=1294705 != end-start=145."
+    ],
+    "integrity": {
+      "video_tracks": 3,
+      "audio_tracks": 3,
+      "sequence_duration": 145,
+      "max_clip_end": 145,
+      "total_clipitems": 4,
+      "unique_file_defs": 4,
+      "duplicate_clipitem_ids": [],
+      "file_id_errors": [],
+      "duplicate_url_different_file_ids": {},
+      "reused_file_refs": {},
+      "link_consistency_errors": [],
+      "timing_errors": []
+    },
+    "bytes": 12245
+  },
+  {
+    "file": "07_generated_png_plus_audio_link.xml",
+    "xmeml_version": "4",
+    "well_formed": true,
+    "dtd_v4": "NOT_RUN (no official xmeml_v4.dtd; 0 v5-only elements used)",
+    "dtd_v4_error_count": null,
+    "dtd_v5_error_count": 87,
+    "dtd_v5_sample_errors": [
+      "Undeclared DTD attribute 'TL.SQAudioVisibleBase' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQVideoVisibleBase' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQVisibleBaseTime' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQAVDividerPosition' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQHideShyTracks' on <sequence> at /xmeml/sequence[1]."
+    ],
+    "v5_only_elements_used": [],
+    "structural_error_count": 2,
+    "structural_errors": [
+      "<xmeml> version must be '5', got '4'.",
+      "Clipitem clipitem-v2-1 <duration>=1294705 != end-start=145."
+    ],
+    "integrity": {
+      "video_tracks": 3,
+      "audio_tracks": 3,
+      "sequence_duration": 145,
+      "max_clip_end": 145,
+      "total_clipitems": 4,
+      "unique_file_defs": 4,
+      "duplicate_clipitem_ids": [],
+      "file_id_errors": [],
+      "duplicate_url_different_file_ids": {},
+      "reused_file_refs": {},
+      "link_consistency_errors": [],
+      "timing_errors": []
+    },
+    "bytes": 13111
+  },
+  {
+    "file": "08_two_items.xml",
+    "xmeml_version": "4",
+    "well_formed": true,
+    "dtd_v4": "NOT_RUN (no official xmeml_v4.dtd; 0 v5-only elements used)",
+    "dtd_v4_error_count": null,
+    "dtd_v5_error_count": 97,
+    "dtd_v5_sample_errors": [
+      "Undeclared DTD attribute 'TL.SQAudioVisibleBase' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQVideoVisibleBase' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQVisibleBaseTime' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQAVDividerPosition' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQHideShyTracks' on <sequence> at /xmeml/sequence[1]."
+    ],
+    "v5_only_elements_used": [],
+    "structural_error_count": 3,
+    "structural_errors": [
+      "<xmeml> version must be '5', got '4'.",
+      "Clipitem clipitem-v2-1 <duration>=1294705 != end-start=145.",
+      "Clipitem clipitem-v2-2 <duration>=1294705 != end-start=142."
+    ],
+    "integrity": {
+      "video_tracks": 3,
+      "audio_tracks": 3,
+      "sequence_duration": 287,
+      "max_clip_end": 287,
+      "total_clipitems": 8,
+      "unique_file_defs": 8,
+      "duplicate_clipitem_ids": [],
+      "file_id_errors": [],
+      "duplicate_url_different_file_ids": {},
+      "reused_file_refs": {},
+      "link_consistency_errors": [],
+      "timing_errors": []
+    },
+    "bytes": 20390
+  },
+  {
+    "file": "09_six_items_no_pop.xml",
+    "xmeml_version": "4",
+    "well_formed": true,
+    "dtd_v4": "NOT_RUN (no official xmeml_v4.dtd; 0 v5-only elements used)",
+    "dtd_v4_error_count": null,
+    "dtd_v5_error_count": 137,
+    "dtd_v5_sample_errors": [
+      "Undeclared DTD attribute 'TL.SQAudioVisibleBase' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQVideoVisibleBase' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQVisibleBaseTime' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQAVDividerPosition' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQHideShyTracks' on <sequence> at /xmeml/sequence[1]."
+    ],
+    "v5_only_elements_used": [],
+    "structural_error_count": 7,
+    "structural_errors": [
+      "<xmeml> version must be '5', got '4'.",
+      "Clipitem clipitem-v2-1 <duration>=1294705 != end-start=145.",
+      "Clipitem clipitem-v2-2 <duration>=1294705 != end-start=103.",
+      "Clipitem clipitem-v2-3 <duration>=1294705 != end-start=107.",
+      "Clipitem clipitem-v2-4 <duration>=1294705 != end-start=109.",
+      "Clipitem clipitem-v2-5 <duration>=1294705 != end-start=121.",
+      "Clipitem clipitem-v2-6 <duration>=1294705 != end-start=142."
+    ],
+    "integrity": {
+      "video_tracks": 3,
+      "audio_tracks": 3,
+      "sequence_duration": 727,
+      "max_clip_end": 727,
+      "total_clipitems": 20,
+      "unique_file_defs": 13,
+      "duplicate_clipitem_ids": [],
+      "file_id_errors": [],
+      "duplicate_url_different_file_ids": {},
+      "reused_file_refs": {
+        "file-1": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/thread_04.png"
+        },
+        "file-2": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/vo_04.mp3"
+        },
+        "file-3": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/meme_01_long_with_audio.mp4"
+        },
+        "file-5": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/thread_05.png"
+        },
+        "file-6": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/vo_05.mp3"
+        },
+        "file-7": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/meme_02_short_with_audio.mp4"
+        },
+        "file-9": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/thread_06.png"
+        }
+      },
+      "link_consistency_errors": [],
+      "timing_errors": []
+    },
+    "bytes": 34872
+  },
+  {
+    "file": "10_six_items_with_pop.xml",
+    "xmeml_version": "4",
+    "well_formed": true,
+    "dtd_v4": "NOT_RUN (no official xmeml_v4.dtd; 0 v5-only elements used)",
+    "dtd_v4_error_count": null,
+    "dtd_v5_error_count": 137,
+    "dtd_v5_sample_errors": [
+      "Undeclared DTD attribute 'TL.SQAudioVisibleBase' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQVideoVisibleBase' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQVisibleBaseTime' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQAVDividerPosition' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQHideShyTracks' on <sequence> at /xmeml/sequence[1]."
+    ],
+    "v5_only_elements_used": [],
+    "structural_error_count": 7,
+    "structural_errors": [
+      "<xmeml> version must be '5', got '4'.",
+      "Clipitem clipitem-v2-1 <duration>=1294705 != end-start=145.",
+      "Clipitem clipitem-v2-2 <duration>=1294705 != end-start=103.",
+      "Clipitem clipitem-v2-3 <duration>=1294705 != end-start=107.",
+      "Clipitem clipitem-v2-4 <duration>=1294705 != end-start=109.",
+      "Clipitem clipitem-v2-5 <duration>=1294705 != end-start=121.",
+      "Clipitem clipitem-v2-6 <duration>=1294705 != end-start=142."
+    ],
+    "integrity": {
+      "video_tracks": 3,
+      "audio_tracks": 3,
+      "sequence_duration": 727,
+      "max_clip_end": 727,
+      "total_clipitems": 26,
+      "unique_file_defs": 14,
+      "duplicate_clipitem_ids": [],
+      "file_id_errors": [],
+      "duplicate_url_different_file_ids": {},
+      "reused_file_refs": {
+        "file-1": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/thread_04.png"
+        },
+        "file-2": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/vo_04.mp3"
+        },
+        "file-3": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/meme_01_long_with_audio.mp4"
+        },
+        "file-5": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/thread_05.png"
+        },
+        "file-6": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/vo_05.mp3"
+        },
+        "file-7": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/meme_02_short_with_audio.mp4"
+        },
+        "file-9": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/thread_06.png"
+        },
+        "file-pop": {
+          "total_clipitem_uses": 6,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/pop_sfx.wav"
+        }
+      },
+      "link_consistency_errors": [],
+      "timing_errors": []
+    },
+    "bytes": 38865
+  },
+  {
+    "file": "10b_pop_no_file_reuse.xml",
+    "xmeml_version": "4",
+    "well_formed": true,
+    "dtd_v4": "NOT_RUN (no official xmeml_v4.dtd; 0 v5-only elements used)",
+    "dtd_v4_error_count": null,
+    "dtd_v5_error_count": 137,
+    "dtd_v5_sample_errors": [
+      "Undeclared DTD attribute 'TL.SQAudioVisibleBase' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQVideoVisibleBase' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQVisibleBaseTime' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQAVDividerPosition' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQHideShyTracks' on <sequence> at /xmeml/sequence[1]."
+    ],
+    "v5_only_elements_used": [],
+    "structural_error_count": 7,
+    "structural_errors": [
+      "<xmeml> version must be '5', got '4'.",
+      "Clipitem clipitem-v2-1 <duration>=1294705 != end-start=145.",
+      "Clipitem clipitem-v2-2 <duration>=1294705 != end-start=103.",
+      "Clipitem clipitem-v2-3 <duration>=1294705 != end-start=107.",
+      "Clipitem clipitem-v2-4 <duration>=1294705 != end-start=109.",
+      "Clipitem clipitem-v2-5 <duration>=1294705 != end-start=121.",
+      "Clipitem clipitem-v2-6 <duration>=1294705 != end-start=142."
+    ],
+    "integrity": {
+      "video_tracks": 3,
+      "audio_tracks": 3,
+      "sequence_duration": 727,
+      "max_clip_end": 727,
+      "total_clipitems": 26,
+      "unique_file_defs": 19,
+      "duplicate_clipitem_ids": [],
+      "file_id_errors": [],
+      "duplicate_url_different_file_ids": {
+        "file://localhost/C:/Threads_Timeline_Sample/test_assets/pop_sfx.wav": [
+          "file-pop-1",
+          "file-pop-2",
+          "file-pop-3",
+          "file-pop-4",
+          "file-pop-5",
+          "file-pop-6"
+        ]
+      },
+      "reused_file_refs": {
+        "file-1": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/thread_04.png"
+        },
+        "file-2": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/vo_04.mp3"
+        },
+        "file-3": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/meme_01_long_with_audio.mp4"
+        },
+        "file-5": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/thread_05.png"
+        },
+        "file-6": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/vo_05.mp3"
+        },
+        "file-7": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/meme_02_short_with_audio.mp4"
+        },
+        "file-9": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/thread_06.png"
+        }
+      },
+      "link_consistency_errors": [],
+      "timing_errors": []
+    },
+    "bytes": 42031
+  },
+  {
+    "file": "11_full_tracks_7v_6a.xml",
+    "xmeml_version": "4",
+    "well_formed": true,
+    "dtd_v4": "NOT_RUN (no official xmeml_v4.dtd; 0 v5-only elements used)",
+    "dtd_v4_error_count": null,
+    "dtd_v5_error_count": 189,
+    "dtd_v5_sample_errors": [
+      "Undeclared DTD attribute 'TL.SQAudioVisibleBase' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQVideoVisibleBase' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQVisibleBaseTime' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQAVDividerPosition' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQHideShyTracks' on <sequence> at /xmeml/sequence[1]."
+    ],
+    "v5_only_elements_used": [],
+    "structural_error_count": 7,
+    "structural_errors": [
+      "<xmeml> version must be '5', got '4'.",
+      "Clipitem clipitem-v2-1 <duration>=1294705 != end-start=145.",
+      "Clipitem clipitem-v2-2 <duration>=1294705 != end-start=103.",
+      "Clipitem clipitem-v2-3 <duration>=1294705 != end-start=107.",
+      "Clipitem clipitem-v2-4 <duration>=1294705 != end-start=109.",
+      "Clipitem clipitem-v2-5 <duration>=1294705 != end-start=121.",
+      "Clipitem clipitem-v2-6 <duration>=1294705 != end-start=142."
+    ],
+    "integrity": {
+      "video_tracks": 7,
+      "audio_tracks": 6,
+      "sequence_duration": 727,
+      "max_clip_end": 727,
+      "total_clipitems": 26,
+      "unique_file_defs": 14,
+      "duplicate_clipitem_ids": [],
+      "file_id_errors": [],
+      "duplicate_url_different_file_ids": {},
+      "reused_file_refs": {
+        "file-1": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/thread_04.png"
+        },
+        "file-2": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/vo_04.mp3"
+        },
+        "file-3": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/meme_01_long_with_audio.mp4"
+        },
+        "file-5": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/thread_05.png"
+        },
+        "file-6": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/vo_05.mp3"
+        },
+        "file-7": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/meme_02_short_with_audio.mp4"
+        },
+        "file-9": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/thread_06.png"
+        },
+        "file-pop": {
+          "total_clipitem_uses": 6,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/pop_sfx.wav"
+        }
+      },
+      "link_consistency_errors": [],
+      "timing_errors": []
+    },
+    "bytes": 41096
+  },
+  {
+    "file": "12_full_timeline_special_chars.xml",
+    "xmeml_version": "4",
+    "well_formed": true,
+    "dtd_v4": "NOT_RUN (no official xmeml_v4.dtd; 0 v5-only elements used)",
+    "dtd_v4_error_count": null,
+    "dtd_v5_error_count": 189,
+    "dtd_v5_sample_errors": [
+      "Undeclared DTD attribute 'TL.SQAudioVisibleBase' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQVideoVisibleBase' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQVisibleBaseTime' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQAVDividerPosition' on <sequence> at /xmeml/sequence[1].",
+      "Undeclared DTD attribute 'TL.SQHideShyTracks' on <sequence> at /xmeml/sequence[1]."
+    ],
+    "v5_only_elements_used": [],
+    "structural_error_count": 7,
+    "structural_errors": [
+      "<xmeml> version must be '5', got '4'.",
+      "Clipitem clipitem-v2-1 <duration>=1294705 != end-start=137.",
+      "Clipitem clipitem-v2-2 <duration>=1294705 != end-start=127.",
+      "Clipitem clipitem-v2-3 <duration>=1294705 != end-start=107.",
+      "Clipitem clipitem-v2-4 <duration>=1294705 != end-start=109.",
+      "Clipitem clipitem-v2-5 <duration>=1294705 != end-start=121.",
+      "Clipitem clipitem-v2-6 <duration>=1294705 != end-start=142."
+    ],
+    "integrity": {
+      "video_tracks": 7,
+      "audio_tracks": 6,
+      "sequence_duration": 743,
+      "max_clip_end": 743,
+      "total_clipitems": 26,
+      "unique_file_defs": 19,
+      "duplicate_clipitem_ids": [],
+      "file_id_errors": [],
+      "duplicate_url_different_file_ids": {},
+      "reused_file_refs": {
+        "file-3": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/meme_01_long_with_audio.mp4"
+        },
+        "file-7": {
+          "total_clipitem_uses": 2,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/meme_02_short_with_audio.mp4"
+        },
+        "file-pop": {
+          "total_clipitem_uses": 6,
+          "pathurl": "file://localhost/C:/Threads_Timeline_Sample/test_assets/pop_sfx.wav"
+        }
+      },
+      "link_consistency_errors": [],
+      "timing_errors": []
+    },
+    "bytes": 46110
+  }
+]

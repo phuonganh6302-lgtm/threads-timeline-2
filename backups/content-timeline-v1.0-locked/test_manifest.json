@@ -1,0 +1,65 @@
+{
+  "pop_audio": "test_assets/pop_sfx.wav",
+  "items": [
+    {
+      "id": "item_01",
+      "description": "PNG+MP3, meme longer (5.0s) capped at 2.0s with audio, Pop 0.8s overlaps last 0.8s of meme, Unicode path",
+      "image": "test_assets/thread_01_bài đăng đầu.png",
+      "voiceover": "test_assets/vo_01_bài đọc.mp3",
+      "meme": "test_assets/meme_01_long_with_audio.mp4",
+      "meme_enabled": true,
+      "meme_duration_seconds": 2.0,
+      "meme_audio_enabled": true
+    },
+    {
+      "id": "item_02",
+      "description": "Meme shorter (1.2s) than 2.5s config (no loop/freeze), Pop 0.8s overlaps last 0.8s of 1.2s meme, spaces in path",
+      "image": "test_assets/thread_02_space test.png",
+      "voiceover": "test_assets/vo_02_space test.mp3",
+      "meme": "test_assets/meme_02_short_with_audio.mp4",
+      "meme_enabled": true,
+      "meme_duration_seconds": 2.5,
+      "meme_audio_enabled": true
+    },
+    {
+      "id": "item_03",
+      "description": "Meme WITHOUT audio stream (A3 omitted even when meme_audio_enabled=true), special #& path, Pop 0.8s",
+      "image": "test_assets/thread_03_special#&char.png",
+      "voiceover": "test_assets/vo_03.mp3",
+      "meme": "test_assets/meme_03_no_audio.mp4",
+      "meme_enabled": true,
+      "meme_duration_seconds": 1.5,
+      "meme_audio_enabled": true
+    },
+    {
+      "id": "item_04",
+      "description": "PNG+MP3 only (no meme): V2 holds across VO + 0.8s Pop transition, Pop 0.8s on A2",
+      "image": "test_assets/thread_04.png",
+      "voiceover": "test_assets/vo_04.mp3",
+      "meme": null,
+      "meme_enabled": false,
+      "meme_duration_seconds": 0.0,
+      "meme_audio_enabled": false
+    },
+    {
+      "id": "item_05",
+      "description": "Meme with audio stream but meme_audio_enabled=false (A3 omitted), Pop 0.8s overlaps last 0.8s of 1.8s meme",
+      "image": "test_assets/thread_05.png",
+      "voiceover": "test_assets/vo_05.mp3",
+      "meme": "test_assets/meme_01_long_with_audio.mp4",
+      "meme_enabled": true,
+      "meme_duration_seconds": 1.8,
+      "meme_audio_enabled": false
+    },
+    {
+      "id": "item_06",
+      "description": "Last item: Pop 0.8s is mandatory and overlaps last 0.8s of 1.2s meme (no silent skipping)",
+      "image": "test_assets/thread_06.png",
+      "voiceover": "test_assets/vo_06.mp3",
+      "meme": "test_assets/meme_02_short_with_audio.mp4",
+      "meme_enabled": true,
+      "meme_duration_seconds": 2.0,
+      "meme_audio_enabled": true
+    }
+  ]
+}

@@ -1,0 +1,1121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE xmeml>
+<xmeml version="4">
+  <sequence id="sequence-1" TL.SQAudioVisibleBase="0" TL.SQVideoVisibleBase="0" TL.SQVisibleBaseTime="0" TL.SQAVDividerPosition="0.5" TL.SQHideShyTracks="0" TL.SQHeaderWidth="204" Monitor.ProgramZoomOut="1262874412800" Monitor.ProgramZoomIn="0" TL.SQTimePerPixel="0.014024353549600375" MZ.EditLine="0" MZ.Sequence.PreviewFrameSizeHeight="1920" MZ.Sequence.PreviewFrameSizeWidth="1080" MZ.Sequence.AudioTimeDisplayFormat="200" MZ.Sequence.PreviewRenderingClassID="1061109567" MZ.Sequence.PreviewRenderingPresetCodec="1634755443" MZ.Sequence.PreviewRenderingPresetPath="EncoderPresets\SequencePreview\9678af98-a7b7-4bdb-b477-7ac9c8df4a4e\QuickTime.epr" MZ.Sequence.PreviewUseMaxRenderQuality="false" MZ.Sequence.PreviewUseMaxBitDepth="false" MZ.Sequence.EditingModeGUID="9678af98-a7b7-4bdb-b477-7ac9c8df4a4e" MZ.Sequence.VideoTimeDisplayFormat="102" MZ.WorkOutPoint="1262872296000" MZ.WorkInPoint="0" explodedTracks="true">
+    <uuid>84a8caed-5f8e-42e0-bcef-e0cadc0285d7</uuid>
+    <duration>727</duration>
+    <rate>
+      <timebase>30</timebase>
+      <ntsc>FALSE</ntsc>
+    </rate>
+    <name>Threads_Diag_11_Full_Tracks_7V_6A</name>
+    <media>
+      <video>
+        <format>
+          <samplecharacteristics>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <codec>
+              <name>Apple ProRes 422</name>
+              <appspecificdata>
+                <appname>Final Cut Pro</appname>
+                <appmanufacturer>Apple Inc.</appmanufacturer>
+                <appversion>7.0</appversion>
+                <data>
+                  <qtcodec>
+                    <codecname>Apple ProRes 422</codecname>
+                    <codectypename>Apple ProRes 422</codectypename>
+                    <codectypecode>apcn</codectypecode>
+                    <codecvendorcode>appl</codecvendorcode>
+                    <spatialquality>1024</spatialquality>
+                    <temporalquality>0</temporalquality>
+                    <keyframerate>0</keyframerate>
+                    <datarate>0</datarate>
+                  </qtcodec>
+                </data>
+              </appspecificdata>
+            </codec>
+            <width>1080</width>
+            <height>1920</height>
+            <anamorphic>FALSE</anamorphic>
+            <pixelaspectratio>square</pixelaspectratio>
+            <fielddominance>none</fielddominance>
+            <colordepth>24</colordepth>
+          </samplecharacteristics>
+        </format>
+        <track TL.SQTrackShy="0" TL.SQTrackExpandedHeight="41" TL.SQTrackExpanded="0" MZ.TrackTargeted="0">
+          <enabled>TRUE</enabled>
+          <locked>FALSE</locked>
+        </track>
+        <track TL.SQTrackShy="0" TL.SQTrackExpandedHeight="41" TL.SQTrackExpanded="0" MZ.TrackTargeted="1">
+          <clipitem id="clipitem-v2-1">
+            <masterclipid>masterclip-1</masterclipid>
+            <name>thread_04.png</name>
+            <enabled>TRUE</enabled>
+            <duration>1294705</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>0</start>
+            <end>145</end>
+            <in>108000</in>
+            <out>108145</out>
+            <pproTicksIn>914457600000000</pproTicksIn>
+            <pproTicksOut>915685344000000</pproTicksOut>
+            <alphatype>none</alphatype>
+            <pixelaspectratio>square</pixelaspectratio>
+            <anamorphic>FALSE</anamorphic>
+            <file id="file-1">
+              <name>thread_04.png</name>
+              <pathurl>file://localhost/C:/Threads_Timeline_Sample/test_assets/thread_04.png</pathurl>
+              <rate>
+                <timebase>30</timebase>
+                <ntsc>FALSE</ntsc>
+              </rate>
+              <timecode>
+                <rate>
+                  <timebase>30</timebase>
+                  <ntsc>FALSE</ntsc>
+                </rate>
+                <string>00:00:00:00</string>
+                <frame>0</frame>
+                <displayformat>NDF</displayformat>
+              </timecode>
+              <media>
+                <video>
+                  <samplecharacteristics>
+                    <rate>
+                      <timebase>30</timebase>
+                      <ntsc>FALSE</ntsc>
+                    </rate>
+                    <width>1080</width>
+                    <height>1920</height>
+                    <anamorphic>FALSE</anamorphic>
+                    <pixelaspectratio>square</pixelaspectratio>
+                    <fielddominance>none</fielddominance>
+                  </samplecharacteristics>
+                </video>
+              </media>
+            </file>
+            <logginginfo>
+              <description />
+              <scene />
+              <shottake />
+              <lognote />
+              <good />
+              <originalvideofilename />
+              <originalaudiofilename />
+            </logginginfo>
+            <colorinfo>
+              <lut />
+              <lut1 />
+              <asc_sop />
+              <asc_sat />
+              <lut2 />
+            </colorinfo>
+            <labels>
+              <label2>Lavender</label2>
+            </labels>
+          </clipitem>
+          <clipitem id="clipitem-v2-2">
+            <masterclipid>masterclip-2</masterclipid>
+            <name>thread_05.png</name>
+            <enabled>TRUE</enabled>
+            <duration>1294705</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>145</start>
+            <end>248</end>
+            <in>108000</in>
+            <out>108103</out>
+            <pproTicksIn>914457600000000</pproTicksIn>
+            <pproTicksOut>915329721600000</pproTicksOut>
+            <alphatype>none</alphatype>
+            <pixelaspectratio>square</pixelaspectratio>
+            <anamorphic>FALSE</anamorphic>
+            <file id="file-5">
+              <name>thread_05.png</name>
+              <pathurl>file://localhost/C:/Threads_Timeline_Sample/test_assets/thread_05.png</pathurl>
+              <rate>
+                <timebase>30</timebase>
+                <ntsc>FALSE</ntsc>
+              </rate>
+              <timecode>
+                <rate>
+                  <timebase>30</timebase>
+                  <ntsc>FALSE</ntsc>
+                </rate>
+                <string>00:00:00:00</string>
+                <frame>0</frame>
+                <displayformat>NDF</displayformat>
+              </timecode>
+              <media>
+                <video>
+                  <samplecharacteristics>
+                    <rate>
+                      <timebase>30</timebase>
+                      <ntsc>FALSE</ntsc>
+                    </rate>
+                    <width>1080</width>
+                    <height>1920</height>
+                    <anamorphic>FALSE</anamorphic>
+                    <pixelaspectratio>square</pixelaspectratio>
+                    <fielddominance>none</fielddominance>
+                  </samplecharacteristics>
+                </video>
+              </media>
+            </file>
+            <logginginfo>
+              <description />
+              <scene />
+              <shottake />
+              <lognote />
+              <good />
+              <originalvideofilename />
+              <originalaudiofilename />
+            </logginginfo>
+            <colorinfo>
+              <lut />
+              <lut1 />
+              <asc_sop />
+              <asc_sat />
+              <lut2 />
+            </colorinfo>
+            <labels>
+              <label2>Lavender</label2>
+            </labels>
+          </clipitem>
+          <clipitem id="clipitem-v2-3">
+            <masterclipid>masterclip-3</masterclipid>
+            <name>thread_06.png</name>
+            <enabled>TRUE</enabled>
+            <duration>1294705</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>248</start>
+            <end>355</end>
+            <in>108000</in>
+            <out>108107</out>
+            <pproTicksIn>914457600000000</pproTicksIn>
+            <pproTicksOut>915363590400000</pproTicksOut>
+            <alphatype>none</alphatype>
+            <pixelaspectratio>square</pixelaspectratio>
+            <anamorphic>FALSE</anamorphic>
+            <file id="file-9">
+              <name>thread_06.png</name>
+              <pathurl>file://localhost/C:/Threads_Timeline_Sample/test_assets/thread_06.png</pathurl>
+              <rate>
+                <timebase>30</timebase>
+                <ntsc>FALSE</ntsc>
+              </rate>
+              <timecode>
+                <rate>
+                  <timebase>30</timebase>
+                  <ntsc>FALSE</ntsc>
+                </rate>
+                <string>00:00:00:00</string>
+                <frame>0</frame>
+                <displayformat>NDF</displayformat>
+              </timecode>
+              <media>
+                <video>
+                  <samplecharacteristics>
+                    <rate>
+                      <timebase>30</timebase>
+                      <ntsc>FALSE</ntsc>
+                    </rate>
+                    <width>1080</width>
+                    <height>1920</height>
+                    <anamorphic>FALSE</anamorphic>
+                    <pixelaspectratio>square</pixelaspectratio>
+                    <fielddominance>none</fielddominance>
+                  </samplecharacteristics>
+                </video>
+              </media>
+            </file>
+            <logginginfo>
+              <description />
+              <scene />
+              <shottake />
+              <lognote />
+              <good />
+              <originalvideofilename />
+              <originalaudiofilename />
+            </logginginfo>
+            <colorinfo>
+              <lut />
+              <lut1 />
+              <asc_sop />
+              <asc_sat />
+              <lut2 />
+            </colorinfo>
+            <labels>
+              <label2>Lavender</label2>
+            </labels>
+          </clipitem>
+          <clipitem id="clipitem-v2-4">
+            <masterclipid>masterclip-1</masterclipid>
+            <name>thread_04.png</name>
+            <enabled>TRUE</enabled>
+            <duration>1294705</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>355</start>
+            <end>464</end>
+            <in>108000</in>
+            <out>108109</out>
+            <pproTicksIn>914457600000000</pproTicksIn>
+            <pproTicksOut>915380524800000</pproTicksOut>
+            <alphatype>none</alphatype>
+            <pixelaspectratio>square</pixelaspectratio>
+            <anamorphic>FALSE</anamorphic>
+            <file id="file-1" />
+            <logginginfo>
+              <description />
+              <scene />
+              <shottake />
+              <lognote />
+              <good />
+              <originalvideofilename />
+              <originalaudiofilename />
+            </logginginfo>
+            <colorinfo>
+              <lut />
+              <lut1 />
+              <asc_sop />
+              <asc_sat />
+              <lut2 />
+            </colorinfo>
+            <labels>
+              <label2>Lavender</label2>
+            </labels>
+          </clipitem>
+          <clipitem id="clipitem-v2-5">
+            <masterclipid>masterclip-2</masterclipid>
+            <name>thread_05.png</name>
+            <enabled>TRUE</enabled>
+            <duration>1294705</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>464</start>
+            <end>585</end>
+            <in>108000</in>
+            <out>108121</out>
+            <pproTicksIn>914457600000000</pproTicksIn>
+            <pproTicksOut>915482131200000</pproTicksOut>
+            <alphatype>none</alphatype>
+            <pixelaspectratio>square</pixelaspectratio>
+            <anamorphic>FALSE</anamorphic>
+            <file id="file-5" />
+            <logginginfo>
+              <description />
+              <scene />
+              <shottake />
+              <lognote />
+              <good />
+              <originalvideofilename />
+              <originalaudiofilename />
+            </logginginfo>
+            <colorinfo>
+              <lut />
+              <lut1 />
+              <asc_sop />
+              <asc_sat />
+              <lut2 />
+            </colorinfo>
+            <labels>
+              <label2>Lavender</label2>
+            </labels>
+          </clipitem>
+          <clipitem id="clipitem-v2-6">
+            <masterclipid>masterclip-3</masterclipid>
+            <name>thread_06.png</name>
+            <enabled>TRUE</enabled>
+            <duration>1294705</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>585</start>
+            <end>727</end>
+            <in>108000</in>
+            <out>108142</out>
+            <pproTicksIn>914457600000000</pproTicksIn>
+            <pproTicksOut>915659942400000</pproTicksOut>
+            <alphatype>none</alphatype>
+            <pixelaspectratio>square</pixelaspectratio>
+            <anamorphic>FALSE</anamorphic>
+            <file id="file-9" />
+            <logginginfo>
+              <description />
+              <scene />
+              <shottake />
+              <lognote />
+              <good />
+              <originalvideofilename />
+              <originalaudiofilename />
+            </logginginfo>
+            <colorinfo>
+              <lut />
+              <lut1 />
+              <asc_sop />
+              <asc_sat />
+              <lut2 />
+            </colorinfo>
+            <labels>
+              <label2>Lavender</label2>
+            </labels>
+          </clipitem>
+          <enabled>TRUE</enabled>
+          <locked>FALSE</locked>
+        </track>
+        <track TL.SQTrackShy="0" TL.SQTrackExpandedHeight="41" TL.SQTrackExpanded="0" MZ.TrackTargeted="0">
+          <clipitem id="clipitem-v3-1">
+            <name>meme_01_long_with_audio.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>60</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>85</start>
+            <end>145</end>
+            <in>0</in>
+            <out>60</out>
+            <file id="file-3">
+              <name>meme_01_long_with_audio.mp4</name>
+              <pathurl>file://localhost/C:/Threads_Timeline_Sample/test_assets/meme_01_long_with_audio.mp4</pathurl>
+              <rate>
+                <timebase>30</timebase>
+                <ntsc>FALSE</ntsc>
+              </rate>
+              <duration>150</duration>
+              <media>
+                <video>
+                  <samplecharacteristics>
+                    <rate>
+                      <timebase>30</timebase>
+                      <ntsc>FALSE</ntsc>
+                    </rate>
+                    <width>1080</width>
+                    <height>1920</height>
+                    <anamorphic>FALSE</anamorphic>
+                    <pixelaspectratio>square</pixelaspectratio>
+                    <fielddominance>none</fielddominance>
+                  </samplecharacteristics>
+                </video>
+              </media>
+            </file>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <link>
+              <linkclipref>clipitem-v3-1</linkclipref>
+              <mediatype>video</mediatype>
+              <trackindex>3</trackindex>
+              <clipindex>1</clipindex>
+            </link>
+            <link>
+              <linkclipref>clipitem-a3-1</linkclipref>
+              <mediatype>audio</mediatype>
+              <trackindex>3</trackindex>
+              <clipindex>1</clipindex>
+            </link>
+          </clipitem>
+          <clipitem id="clipitem-v3-2">
+            <name>meme_02_short_with_audio.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>36</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>212</start>
+            <end>248</end>
+            <in>0</in>
+            <out>36</out>
+            <file id="file-7">
+              <name>meme_02_short_with_audio.mp4</name>
+              <pathurl>file://localhost/C:/Threads_Timeline_Sample/test_assets/meme_02_short_with_audio.mp4</pathurl>
+              <rate>
+                <timebase>30</timebase>
+                <ntsc>FALSE</ntsc>
+              </rate>
+              <duration>36</duration>
+              <media>
+                <video>
+                  <samplecharacteristics>
+                    <rate>
+                      <timebase>30</timebase>
+                      <ntsc>FALSE</ntsc>
+                    </rate>
+                    <width>1080</width>
+                    <height>1920</height>
+                    <anamorphic>FALSE</anamorphic>
+                    <pixelaspectratio>square</pixelaspectratio>
+                    <fielddominance>none</fielddominance>
+                  </samplecharacteristics>
+                </video>
+              </media>
+            </file>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <link>
+              <linkclipref>clipitem-v3-2</linkclipref>
+              <mediatype>video</mediatype>
+              <trackindex>3</trackindex>
+              <clipindex>2</clipindex>
+            </link>
+            <link>
+              <linkclipref>clipitem-a3-2</linkclipref>
+              <mediatype>audio</mediatype>
+              <trackindex>3</trackindex>
+              <clipindex>2</clipindex>
+            </link>
+          </clipitem>
+          <clipitem id="clipitem-v3-3">
+            <name>meme_03_no_audio.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>45</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>310</start>
+            <end>355</end>
+            <in>0</in>
+            <out>45</out>
+            <file id="file-11">
+              <name>meme_03_no_audio.mp4</name>
+              <pathurl>file://localhost/C:/Threads_Timeline_Sample/test_assets/meme_03_no_audio.mp4</pathurl>
+              <rate>
+                <timebase>30</timebase>
+                <ntsc>FALSE</ntsc>
+              </rate>
+              <duration>60</duration>
+              <media>
+                <video>
+                  <samplecharacteristics>
+                    <rate>
+                      <timebase>30</timebase>
+                      <ntsc>FALSE</ntsc>
+                    </rate>
+                    <width>1080</width>
+                    <height>1920</height>
+                    <anamorphic>FALSE</anamorphic>
+                    <pixelaspectratio>square</pixelaspectratio>
+                    <fielddominance>none</fielddominance>
+                  </samplecharacteristics>
+                </video>
+              </media>
+            </file>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-v3-5">
+            <name>meme_01_long_with_audio.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>54</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>531</start>
+            <end>585</end>
+            <in>0</in>
+            <out>54</out>
+            <file id="file-3" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-v3-6">
+            <name>meme_02_short_with_audio.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>36</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>691</start>
+            <end>727</end>
+            <in>0</in>
+            <out>36</out>
+            <file id="file-7" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <link>
+              <linkclipref>clipitem-v3-6</linkclipref>
+              <mediatype>video</mediatype>
+              <trackindex>3</trackindex>
+              <clipindex>5</clipindex>
+            </link>
+            <link>
+              <linkclipref>clipitem-a3-6</linkclipref>
+              <mediatype>audio</mediatype>
+              <trackindex>3</trackindex>
+              <clipindex>3</clipindex>
+            </link>
+          </clipitem>
+          <enabled>TRUE</enabled>
+          <locked>FALSE</locked>
+        </track>
+        <track TL.SQTrackShy="0" TL.SQTrackExpandedHeight="41" TL.SQTrackExpanded="0" MZ.TrackTargeted="0">
+          <enabled>TRUE</enabled>
+          <locked>FALSE</locked>
+        </track>
+        <track TL.SQTrackShy="0" TL.SQTrackExpandedHeight="41" TL.SQTrackExpanded="0" MZ.TrackTargeted="0">
+          <enabled>TRUE</enabled>
+          <locked>FALSE</locked>
+        </track>
+        <track TL.SQTrackShy="0" TL.SQTrackExpandedHeight="41" TL.SQTrackExpanded="0" MZ.TrackTargeted="0">
+          <enabled>TRUE</enabled>
+          <locked>FALSE</locked>
+        </track>
+        <track TL.SQTrackShy="0" TL.SQTrackExpandedHeight="41" TL.SQTrackExpanded="0" MZ.TrackTargeted="0">
+          <enabled>TRUE</enabled>
+          <locked>FALSE</locked>
+        </track>
+      </video>
+      <audio>
+        <numOutputChannels>1</numOutputChannels>
+        <format>
+          <samplecharacteristics>
+            <depth>16</depth>
+            <samplerate>48000</samplerate>
+          </samplecharacteristics>
+        </format>
+        <outputs>
+          <group>
+            <index>1</index>
+            <numchannels>1</numchannels>
+            <downmix>0</downmix>
+            <channel>
+              <index>1</index>
+            </channel>
+          </group>
+          <group>
+            <index>2</index>
+            <numchannels>1</numchannels>
+            <downmix>0</downmix>
+            <channel>
+              <index>2</index>
+            </channel>
+          </group>
+        </outputs>
+        <track TL.SQTrackAudioKeyframeStyle="0" TL.SQTrackShy="0" TL.SQTrackExpandedHeight="41" TL.SQTrackExpanded="0" MZ.TrackTargeted="1" PannerCurrentValue="0.5" PannerIsInverted="true" PannerStartKeyframe="-91445760000000000,0.5,0,0,0,0,0,0" PannerName="Balance" currentExplodedTrackIndex="0" totalExplodedTrackCount="1" premiereTrackType="Mono">
+          <clipitem id="clipitem-a1-1">
+            <name>vo_04.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>85</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>0</start>
+            <end>85</end>
+            <in>0</in>
+            <out>85</out>
+            <file id="file-2">
+              <name>vo_04.mp3</name>
+              <pathurl>file://localhost/C:/Threads_Timeline_Sample/test_assets/vo_04.mp3</pathurl>
+              <rate>
+                <timebase>30</timebase>
+                <ntsc>FALSE</ntsc>
+              </rate>
+              <duration>85</duration>
+              <media>
+                <audio>
+                  <samplecharacteristics>
+                    <depth>16</depth>
+                    <samplerate>48000</samplerate>
+                  </samplecharacteristics>
+                  <channelcount>2</channelcount>
+                </audio>
+              </media>
+            </file>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-a1-2">
+            <name>vo_05.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>67</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>145</start>
+            <end>212</end>
+            <in>0</in>
+            <out>67</out>
+            <file id="file-6">
+              <name>vo_05.mp3</name>
+              <pathurl>file://localhost/C:/Threads_Timeline_Sample/test_assets/vo_05.mp3</pathurl>
+              <rate>
+                <timebase>30</timebase>
+                <ntsc>FALSE</ntsc>
+              </rate>
+              <duration>67</duration>
+              <media>
+                <audio>
+                  <samplecharacteristics>
+                    <depth>16</depth>
+                    <samplerate>48000</samplerate>
+                  </samplecharacteristics>
+                  <channelcount>2</channelcount>
+                </audio>
+              </media>
+            </file>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-a1-3">
+            <name>vo_03.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>62</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>248</start>
+            <end>310</end>
+            <in>0</in>
+            <out>62</out>
+            <file id="file-10">
+              <name>vo_03.mp3</name>
+              <pathurl>file://localhost/C:/Threads_Timeline_Sample/test_assets/vo_03.mp3</pathurl>
+              <rate>
+                <timebase>30</timebase>
+                <ntsc>FALSE</ntsc>
+              </rate>
+              <duration>62</duration>
+              <media>
+                <audio>
+                  <samplecharacteristics>
+                    <depth>16</depth>
+                    <samplerate>48000</samplerate>
+                  </samplecharacteristics>
+                  <channelcount>2</channelcount>
+                </audio>
+              </media>
+            </file>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-a1-4">
+            <name>vo_04.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>85</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>355</start>
+            <end>440</end>
+            <in>0</in>
+            <out>85</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-a1-5">
+            <name>vo_05.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>67</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>464</start>
+            <end>531</end>
+            <in>0</in>
+            <out>67</out>
+            <file id="file-6" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-a1-6">
+            <name>vo_06.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>106</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>585</start>
+            <end>691</end>
+            <in>0</in>
+            <out>106</out>
+            <file id="file-12">
+              <name>vo_06.mp3</name>
+              <pathurl>file://localhost/C:/Threads_Timeline_Sample/test_assets/vo_06.mp3</pathurl>
+              <rate>
+                <timebase>30</timebase>
+                <ntsc>FALSE</ntsc>
+              </rate>
+              <duration>106</duration>
+              <media>
+                <audio>
+                  <samplecharacteristics>
+                    <depth>16</depth>
+                    <samplerate>48000</samplerate>
+                  </samplecharacteristics>
+                  <channelcount>2</channelcount>
+                </audio>
+              </media>
+            </file>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <enabled>TRUE</enabled>
+          <locked>FALSE</locked>
+          <outputchannelindex>1</outputchannelindex>
+        </track>
+        <track TL.SQTrackAudioKeyframeStyle="0" TL.SQTrackShy="0" TL.SQTrackExpandedHeight="41" TL.SQTrackExpanded="0" MZ.TrackTargeted="1" PannerCurrentValue="0.5" PannerIsInverted="true" PannerStartKeyframe="-91445760000000000,0.5,0,0,0,0,0,0" PannerName="Balance" currentExplodedTrackIndex="0" totalExplodedTrackCount="1" premiereTrackType="Mono">
+          <clipitem id="clipitem-a2-1">
+            <name>pop_sfx.wav</name>
+            <enabled>TRUE</enabled>
+            <duration>24</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>121</start>
+            <end>145</end>
+            <in>0</in>
+            <out>24</out>
+            <file id="file-pop">
+              <name>pop_sfx.wav</name>
+              <pathurl>file://localhost/C:/Threads_Timeline_Sample/test_assets/pop_sfx.wav</pathurl>
+              <rate>
+                <timebase>30</timebase>
+                <ntsc>FALSE</ntsc>
+              </rate>
+              <duration>24</duration>
+              <media>
+                <audio>
+                  <samplecharacteristics>
+                    <depth>16</depth>
+                    <samplerate>48000</samplerate>
+                  </samplecharacteristics>
+                  <channelcount>2</channelcount>
+                </audio>
+              </media>
+            </file>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-a2-2">
+            <name>pop_sfx.wav</name>
+            <enabled>TRUE</enabled>
+            <duration>24</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>224</start>
+            <end>248</end>
+            <in>0</in>
+            <out>24</out>
+            <file id="file-pop" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-a2-3">
+            <name>pop_sfx.wav</name>
+            <enabled>TRUE</enabled>
+            <duration>24</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>331</start>
+            <end>355</end>
+            <in>0</in>
+            <out>24</out>
+            <file id="file-pop" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-a2-4">
+            <name>pop_sfx.wav</name>
+            <enabled>TRUE</enabled>
+            <duration>24</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>440</start>
+            <end>464</end>
+            <in>0</in>
+            <out>24</out>
+            <file id="file-pop" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-a2-5">
+            <name>pop_sfx.wav</name>
+            <enabled>TRUE</enabled>
+            <duration>24</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>561</start>
+            <end>585</end>
+            <in>0</in>
+            <out>24</out>
+            <file id="file-pop" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-a2-6">
+            <name>pop_sfx.wav</name>
+            <enabled>TRUE</enabled>
+            <duration>24</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>703</start>
+            <end>727</end>
+            <in>0</in>
+            <out>24</out>
+            <file id="file-pop" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <enabled>TRUE</enabled>
+          <locked>FALSE</locked>
+          <outputchannelindex>2</outputchannelindex>
+        </track>
+        <track TL.SQTrackAudioKeyframeStyle="0" TL.SQTrackShy="0" TL.SQTrackExpandedHeight="41" TL.SQTrackExpanded="0" MZ.TrackTargeted="1" PannerCurrentValue="0.5" PannerIsInverted="true" PannerStartKeyframe="-91445760000000000,0.5,0,0,0,0,0,0" PannerName="Balance" currentExplodedTrackIndex="0" totalExplodedTrackCount="1" premiereTrackType="Mono">
+          <clipitem id="clipitem-a3-1">
+            <name>01_item_01_meme_01_long_with_audio_60f.wav</name>
+            <enabled>TRUE</enabled>
+            <duration>60</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>85</start>
+            <end>145</end>
+            <in>0</in>
+            <out>60</out>
+            <file id="file-4">
+              <name>01_item_01_meme_01_long_with_audio_60f.wav</name>
+              <pathurl>file://localhost/C:/Threads_Timeline_Sample/derived_audio/Threads_Timeline_Sample/01_item_01_meme_01_long_with_audio_60f.wav</pathurl>
+              <rate>
+                <timebase>30</timebase>
+                <ntsc>FALSE</ntsc>
+              </rate>
+              <duration>60</duration>
+              <media>
+                <audio>
+                  <samplecharacteristics>
+                    <depth>16</depth>
+                    <samplerate>48000</samplerate>
+                  </samplecharacteristics>
+                  <channelcount>2</channelcount>
+                </audio>
+              </media>
+            </file>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <link>
+              <linkclipref>clipitem-v3-1</linkclipref>
+              <mediatype>video</mediatype>
+              <trackindex>3</trackindex>
+              <clipindex>1</clipindex>
+            </link>
+            <link>
+              <linkclipref>clipitem-a3-1</linkclipref>
+              <mediatype>audio</mediatype>
+              <trackindex>3</trackindex>
+              <clipindex>1</clipindex>
+            </link>
+          </clipitem>
+          <clipitem id="clipitem-a3-2">
+            <name>02_item_02_meme_02_short_with_audio_36f.wav</name>
+            <enabled>TRUE</enabled>
+            <duration>36</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>212</start>
+            <end>248</end>
+            <in>0</in>
+            <out>36</out>
+            <file id="file-8">
+              <name>02_item_02_meme_02_short_with_audio_36f.wav</name>
+              <pathurl>file://localhost/C:/Threads_Timeline_Sample/derived_audio/Threads_Timeline_Sample/02_item_02_meme_02_short_with_audio_36f.wav</pathurl>
+              <rate>
+                <timebase>30</timebase>
+                <ntsc>FALSE</ntsc>
+              </rate>
+              <duration>36</duration>
+              <media>
+                <audio>
+                  <samplecharacteristics>
+                    <depth>16</depth>
+                    <samplerate>48000</samplerate>
+                  </samplecharacteristics>
+                  <channelcount>2</channelcount>
+                </audio>
+              </media>
+            </file>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <link>
+              <linkclipref>clipitem-v3-2</linkclipref>
+              <mediatype>video</mediatype>
+              <trackindex>3</trackindex>
+              <clipindex>2</clipindex>
+            </link>
+            <link>
+              <linkclipref>clipitem-a3-2</linkclipref>
+              <mediatype>audio</mediatype>
+              <trackindex>3</trackindex>
+              <clipindex>2</clipindex>
+            </link>
+          </clipitem>
+          <clipitem id="clipitem-a3-6">
+            <name>06_item_06_meme_02_short_with_audio_36f.wav</name>
+            <enabled>TRUE</enabled>
+            <duration>36</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>691</start>
+            <end>727</end>
+            <in>0</in>
+            <out>36</out>
+            <file id="file-13">
+              <name>06_item_06_meme_02_short_with_audio_36f.wav</name>
+              <pathurl>file://localhost/C:/Threads_Timeline_Sample/derived_audio/Threads_Timeline_Sample/06_item_06_meme_02_short_with_audio_36f.wav</pathurl>
+              <rate>
+                <timebase>30</timebase>
+                <ntsc>FALSE</ntsc>
+              </rate>
+              <duration>36</duration>
+              <media>
+                <audio>
+                  <samplecharacteristics>
+                    <depth>16</depth>
+                    <samplerate>48000</samplerate>
+                  </samplecharacteristics>
+                  <channelcount>2</channelcount>
+                </audio>
+              </media>
+            </file>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <link>
+              <linkclipref>clipitem-v3-6</linkclipref>
+              <mediatype>video</mediatype>
+              <trackindex>3</trackindex>
+              <clipindex>5</clipindex>
+            </link>
+            <link>
+              <linkclipref>clipitem-a3-6</linkclipref>
+              <mediatype>audio</mediatype>
+              <trackindex>3</trackindex>
+              <clipindex>3</clipindex>
+            </link>
+          </clipitem>
+          <enabled>TRUE</enabled>
+          <locked>FALSE</locked>
+          <outputchannelindex>1</outputchannelindex>
+        </track>
+        <track TL.SQTrackAudioKeyframeStyle="0" TL.SQTrackShy="0" TL.SQTrackExpandedHeight="41" TL.SQTrackExpanded="0" MZ.TrackTargeted="0" PannerCurrentValue="0.5" PannerIsInverted="true" PannerStartKeyframe="-91445760000000000,0.5,0,0,0,0,0,0" PannerName="Balance" currentExplodedTrackIndex="0" totalExplodedTrackCount="1" premiereTrackType="Mono">
+          <enabled>TRUE</enabled>
+          <locked>FALSE</locked>
+          <outputchannelindex>1</outputchannelindex>
+        </track>
+        <track TL.SQTrackAudioKeyframeStyle="0" TL.SQTrackShy="0" TL.SQTrackExpandedHeight="41" TL.SQTrackExpanded="0" MZ.TrackTargeted="0" PannerCurrentValue="0.5" PannerIsInverted="true" PannerStartKeyframe="-91445760000000000,0.5,0,0,0,0,0,0" PannerName="Balance" currentExplodedTrackIndex="0" totalExplodedTrackCount="1" premiereTrackType="Mono">
+          <enabled>TRUE</enabled>
+          <locked>FALSE</locked>
+          <outputchannelindex>1</outputchannelindex>
+        </track>
+        <track TL.SQTrackAudioKeyframeStyle="0" TL.SQTrackShy="0" TL.SQTrackExpandedHeight="41" TL.SQTrackExpanded="0" MZ.TrackTargeted="0" PannerCurrentValue="0.5" PannerIsInverted="true" PannerStartKeyframe="-91445760000000000,0.5,0,0,0,0,0,0" PannerName="Balance" currentExplodedTrackIndex="0" totalExplodedTrackCount="1" premiereTrackType="Mono">
+          <enabled>TRUE</enabled>
+          <locked>FALSE</locked>
+          <outputchannelindex>1</outputchannelindex>
+        </track>
+      </audio>
+    </media>
+    <timecode>
+      <rate>
+        <timebase>30</timebase>
+        <ntsc>FALSE</ntsc>
+      </rate>
+      <string>00:00:00:00</string>
+      <frame>0</frame>
+      <displayformat>NDF</displayformat>
+    </timecode>
+    <labels>
+      <label2>Forest</label2>
+    </labels>
+    <logginginfo>
+      <description />
+      <scene />
+      <shottake />
+      <lognote />
+      <good />
+      <originalvideofilename />
+      <originalaudiofilename />
+    </logginginfo>
+  </sequence>
+</xmeml>

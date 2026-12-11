@@ -1,0 +1,6 @@
+{
+  "name": "Threads Timeline Builder XMEML Prototype",
+  "description": "Python prototype for generating XMEML v5 timelines compatible with Adobe Premiere Pro and DaVinci Resolve.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

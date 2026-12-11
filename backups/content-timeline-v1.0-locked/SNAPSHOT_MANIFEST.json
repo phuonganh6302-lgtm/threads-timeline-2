@@ -1,0 +1,61 @@
+{
+  "tag": "content-timeline-v1.0-locked",
+  "created_at": "2026-12-11T10:03:32.534149+00:00",
+  "git_status": "no .git repository present; created snapshot backup instead of git tag",
+  "baseline_tests": {
+    "runner": "python3 -m unittest test_timeline.py -v",
+    "passed": 18,
+    "total": 18,
+    "status": "OK"
+  },
+  "files": {
+    "prototype.py": {
+      "bytes": 93797,
+      "sha256": "bf3bb52e6f7909f501bd86a3942e6f40a913dd0ff1552dd348717fb0cd40eae7"
+    },
+    "test_timeline.py": {
+      "bytes": 84460,
+      "sha256": "4d20c16764e8f4d71b9001f8919af354f54678c94f5f36acae08b9b727fbd842"
+    },
+    "settings.json": {
+      "bytes": 1080,
+      "sha256": "64c17fb1f57360742dd75936b7607605bd4e9ba2e3f672b02b5b4294270f6bfd"
+    },
+    "test_manifest.json": {
+      "bytes": 2497,
+      "sha256": "d11046c292dd2b16b501dc4578be55d4227431ee8c3d61d2f9efb917532539be"
+    },
+    "generate_test_assets.py": {
+      "bytes": 13520,
+      "sha256": "c0646e193839132cc0a5c44def9e8bedd3fc022c588b694a56b86d5e4c882131"
+    },
+    "xmeml_v5.dtd": {
+      "bytes": 12260,
+      "sha256": "c1d7ab00e1681da4303afc5dad2ac61f476d5f0150804fc89c533faa9e9250f5"
+    },
+    "Threads_Timeline_Sample.xml": {
+      "bytes": 43936,
+      "sha256": "4a68b63571690be1abe977ed63e153fadbb35ae6cf2c39ff64e67861be5bb966"
+    },
+    "FFPROBE_MEME_LOG.json": {
+      "bytes": 30795,
+      "sha256": "0f775abb0f78def9f2e60c5491fa3e934a66aea20de2ebd174329cbc1d70abcf"
+    },
+    "README.md": {
+      "bytes": 3723,
+      "sha256": "2a4b94aa858016a1c741b81756afcd48731f2a1fba6e78e8897bade1088dd291"
+    },
+    "TEST_RESULTS.md": {
+      "bytes": 5761,
+      "sha256": "9cf3a68470409fcfc7c95d5837bb5b3eb4e644b1ddbb2b330979dc8c26df93cc"
+    },
+    "XML_NOTES.md": {
+      "bytes": 3661,
+      "sha256": "6aec4f02881391073550a14fdbbc3dd73840767569cbf12e6aeedeeeb8a57637"
+    },
+    "run_prototype_windows.bat": {
+      "bytes": 2470,
+      "sha256": "711eb2f8edab28201a4b4d7fc1b05496e9e69b94f2878e8e8d2f48f5a2642be0"
+    }
+  }
+}
